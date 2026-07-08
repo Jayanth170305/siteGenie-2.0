@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+motor
+pymongo
+python-dotenv
+bcrypt
+PyJWT
+httpx
+google-generativeai
+pydantic
+python-multipart
